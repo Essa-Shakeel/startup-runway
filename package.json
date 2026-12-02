@@ -1,0 +1,14 @@
+{
+  "name": "startup-runway",
+  "version": "1.0.0",
+  "description": "Runway, zero-cash date and 'default alive or dead' from your hiring plan and growth.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/startup-runway/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

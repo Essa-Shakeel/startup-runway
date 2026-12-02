@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Projects 60 months of revenue, expenses, hires and cash in the bank",
+    "Runway in months and the first month cash runs short",
+    "Month cash flow turns positive, to test whether you are default alive",
+    "Hiring plan with a start month for each role",
+    "Cash balance chart and a year-end table, saved in your browser"
+  ],
+  "how": "Revenue in month `m` is `revenue x (1 + g)^(m-1)`, and base expenses compound at their own rate. Cash each month is last month's cash plus revenue minus expenses. The company is default alive if it turns cash-flow positive before cash goes negative.",
+  "topics": ["startup", "runway", "cash-flow"]
+}
